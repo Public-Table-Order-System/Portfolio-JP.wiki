@@ -8,7 +8,7 @@
 # 開発人数(Main) - Back-End 3名 / Front-End 1名 / Android 1名 (総 5名) 
 
 ---
- # Project概要
+ # Project 概要
 
  - 学んだ技術 (Spring Boot,Web,App,DB) を活用し現場で直ぐ適用可能な   
 
