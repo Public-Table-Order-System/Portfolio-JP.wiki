@@ -1,5 +1,5 @@
 # RealTime MQTTを使用するため Amazon EC2 Server 構築
-# 担当 : Ubuntuを利用したServer通信
+# 担当 : Ubuntuを使用したServer通信
 
 - Instance Type : t3.micro
 
